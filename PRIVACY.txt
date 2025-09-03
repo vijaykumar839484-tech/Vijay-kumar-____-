@@ -1,0 +1,1 @@
+This keyboard does NOT collect typed text or sensitive input. Only preferences sync if enabled.

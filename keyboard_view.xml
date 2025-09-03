@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:background="@color/key_bg" android:padding="6dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingBottom="4dp">
+        <TextView android:id="@+id/suggestion1" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:textColor="@color/key_text" android:textSize="16sp" android:padding="6dp" android:text="the"/>
+        <TextView android:id="@+id/suggestion2" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:textColor="@color/key_text" android:textSize="16sp" android:padding="6dp" android:text="to"/>
+        <TextView android:id="@+id/suggestion3" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:textColor="@color/key_text" android:textSize="16sp" android:padding="6dp" android:text="and"/>
+    </LinearLayout>
+
+    <!-- simplified rows (buttons) -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="48dp" android:orientation="horizontal" android:weightSum="10">
+            <Button android:id="@+id/key_q" style="@style/KeyStyle" android:text="q"/>
+            <Button android:id="@+id/key_w" style="@style/KeyStyle" android:text="w"/>
+            <Button android:id="@+id/key_e" style="@style/KeyStyle" android:text="e"/>
+            <Button android:id="@+id/key_r" style="@style/KeyStyle" android:text="r"/>
+            <Button android:id="@+id/key_t" style="@style/KeyStyle" android:text="t"/>
+            <Button android:id="@+id/key_y" style="@style/KeyStyle" android:text="y"/>
+            <Button android:id="@+id/key_u" style="@style/KeyStyle" android:text="u"/>
+            <Button android:id="@+id/key_i" style="@style/KeyStyle" android:text="i"/>
+            <Button android:id="@+id/key_o" style="@style/KeyStyle" android:text="o"/>
+            <Button android:id="@+id/key_p" style="@style/KeyStyle" android:text="p"/>
+        </LinearLayout>
+        <!-- other rows omitted for brevity; similar to previous version -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="48dp" android:orientation="horizontal" android:weightSum="3">
+            <Button android:id="@+id/key_symbols" style="@style/KeyStyleWide" android:text="?123"/>
+            <Button android:id="@+id/key_space" style="@style/KeyStyleSpace" android:text="space"/>
+            <Button android:id="@+id/key_enter" style="@style/KeyStyleWide" android:text="⏎"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

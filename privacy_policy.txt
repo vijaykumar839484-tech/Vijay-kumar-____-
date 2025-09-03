@@ -1,0 +1,4 @@
+Privacy Notice:
+- This keyboard does NOT collect or transmit your typed text or sensitive inputs.
+- Only user preferences (themes, toggles) are optionally synced to Firestore if you enable cloud sync.
+- Do NOT enable cloud sync if you want complete offline usage.
